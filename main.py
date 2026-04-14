@@ -38,9 +38,13 @@ def menu():
             actualizar_nota(id_alumno, nota)
 
         elif opcion == "6":
-            id_alumno = int(input("ID del alumno a eliminar: "))
-            elimnar_alumno(id_alumno)
-        
+            try:
+
+                id_alumno = int(input("ID del alumno a eliminar: "))
+                elimnar_alumno(id_alumno)
+            except ValueError:
+                print("Debes ingresar un número válido")
+            
         elif opcion == "7":
             break
 
